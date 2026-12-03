@@ -1,5 +1,5 @@
 {
-  "name": "ep-drop — File & Appunti P2P",
+  "name": "ep-drop",
   "short_name": "ep-drop",
   "description": "Condivisione istantanea di file e appunti tra dispositivi via WebSocket e WebRTC.",
   "start_url": "/",
